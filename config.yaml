@@ -1,0 +1,83 @@
+# ═══════════════════════════════════════════════════════════════
+#  JARVIS Configuration File
+#  All settings are loaded once at startup.
+#  Edit this file and restart JARVIS to apply changes.
+# ═══════════════════════════════════════════════════════════════
+
+# ── Voice Engine Settings ────────────────────────────────────────────────────
+voice:
+  # STT engine: "google" (online, free) | "whisper" (offline, requires GPU for speed)
+  stt_engine: google
+
+  # Whisper model size (used only when stt_engine = "whisper"):
+  #   tiny | base | small | medium | large
+  #   Larger = more accurate but slower and needs more RAM
+  whisper_model: base
+
+  # Wake-word detection
+  wake_word_enabled: true
+
+  # Porcupine wake-word access key (leave empty to use transcript-based fallback)
+  # Get a free key at: https://picovoice.ai/
+  porcupine_access_key: ""
+
+  # How long (seconds) to wait for speech to begin after wake-word
+  listen_timeout: 8
+
+  # Maximum duration (seconds) of a single utterance
+  phrase_time_limit: 12
+
+  # Text-to-Speech settings (pyttsx3)
+  tts_rate: 175          # Words per minute (default 200). Range: 80–300
+  tts_voice_gender: male # "male" or "female"
+
+
+# ── Brain / Command Router Settings ─────────────────────────────────────────
+brain:
+  # Set to true to enable Ollama LLM fallback for unrecognised commands
+  llm_enabled: false
+
+  # Ollama API host (run `ollama serve` locally first)
+  ollama_host: "http://localhost:11434"
+
+  # Model to use (must be pulled via `ollama pull <model>`)
+  ollama_model: "llama3"
+
+  # Timeout in seconds for LLM API calls
+  llm_timeout: 10
+
+
+# ── Memory / Persistence Settings ───────────────────────────────────────────
+memory:
+  # Directory for history.jsonl and prefs.json (relative to jarvis/ root)
+  data_dir: data
+
+  # Maximum number of recent interactions to keep in memory
+  max_recent: 200
+
+
+# ── Logging Settings ─────────────────────────────────────────────────────────
+logging:
+  # Directory for rotating log files (relative to jarvis/ root)
+  dir: logs
+
+  # Log level: DEBUG | INFO | WARNING | ERROR
+  level: INFO
+
+
+# ── Application / Task Settings ──────────────────────────────────────────────
+apps:
+  # Add custom app name → executable mappings here
+  # Example:
+  #   "my app": "myapp.exe"
+  #   "obs": "C:/Program Files/obs-studio/bin/64bit/obs64.exe"
+  custom_apps: {}
+
+
+# ── GUI Settings ──────────────────────────────────────────────────────────────
+gui:
+  # Window geometry (width x height)
+  geometry: "1280x780"
+
+  # Animation speed multiplier (0.5 = slow, 2.0 = fast)
+  animation_speed: 1.0

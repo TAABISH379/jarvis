@@ -1,0 +1,40 @@
+# ═══════════════════════════════════════════════════════════════
+#  JARVIS — Requirements
+#  Pin major versions; allow patch updates (==X.Y.*)
+# ═══════════════════════════════════════════════════════════════
+
+# ── GUI ──────────────────────────────────────────────────────────────────────
+customtkinter==5.2.*
+
+# ── Voice — STT ──────────────────────────────────────────────────────────────
+SpeechRecognition==3.10.*
+pyaudio==0.2.*                    # Microphone input (may need portaudio on Linux/macOS)
+
+# ── Voice — Offline STT (optional; comment out if using Google only) ─────────
+# faster-whisper==1.0.*           # Uncomment for fully offline STT
+
+# ── Voice — Wake Word (optional; requires Picovoice access key) ──────────────
+# pvporcupine==3.0.*              # Uncomment if you have a Picovoice key
+
+# ── Voice — TTS ──────────────────────────────────────────────────────────────
+pyttsx3==2.90
+
+# ── System Monitoring ────────────────────────────────────────────────────────
+psutil==5.9.*
+
+# ── Volume Control (Windows) ─────────────────────────────────────────────────
+pycaw==20181226                   # Windows Core Audio API wrapper
+comtypes==1.4.*                   # Required by pycaw
+
+# ── Media Key / Input Automation ─────────────────────────────────────────────
+keyboard==0.13.*                  # Global hotkeys + media key simulation
+pyautogui==0.9.*                  # Screenshot + GUI automation fallback
+
+# ── Configuration ─────────────────────────────────────────────────────────────
+PyYAML==6.0.*
+
+# ── HTTP (for LLM / weather API calls) ───────────────────────────────────────
+requests==2.31.*
+
+# ── (Transitive) pillow required by pyautogui ────────────────────────────────
+Pillow==10.*

@@ -1,0 +1,74 @@
+2026-04-06 19:25:51 | INFO     | root | ════════════════════════════════════════════════════════════
+2026-04-06 19:25:51 | INFO     | root |   JARVIS starting up …
+2026-04-06 19:25:51 | INFO     | root | ════════════════════════════════════════════════════════════
+2026-04-06 19:25:51 | INFO     | core.memory | Memory initialised (history=data\history.jsonl, prefs=data\prefs.json)
+2026-04-06 19:25:51 | INFO     | core.brain | Brain initialised (llm=False, model=N/A)
+2026-04-06 19:25:51 | INFO     | comtypes.client._code_cache | Could not import comtypes.gen, trying to create it.
+2026-04-06 19:25:51 | INFO     | comtypes.client._code_cache | Created comtypes.gen directory: 'C:\Users\taabi\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-06 19:25:51 | INFO     | comtypes.client._code_cache | Writing __init__.py file: 'C:\Users\taabi\AppData\Roaming\Python\Python314\site-packages\comtypes\gen\__init__.py'
+2026-04-06 19:25:51 | INFO     | comtypes.client._code_cache | Using writeable comtypes cache directory: 'C:\Users\taabi\AppData\Roaming\Python\Python314\site-packages\comtypes\gen'
+2026-04-06 19:25:51 | INFO     | comtypes.client._generate | Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-04-06 19:25:51 | INFO     | comtypes.client._generate | # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-04-06 19:25:51 | INFO     | comtypes.client._generate | # Generating comtypes.gen.SpeechLib
+2026-04-06 19:25:51 | INFO     | comtypes.client._generate | Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-04-06 19:25:51 | INFO     | comtypes.client._generate | # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-04-06 19:25:51 | INFO     | comtypes.client._generate | # Generating comtypes.gen.stdole
+2026-04-06 19:25:52 | INFO     | core.voice | TTS engine initialised (rate=175, gender=male)
+2026-04-06 19:25:52 | INFO     | core.voice | Google/SpeechRecognition STT ready
+2026-04-06 19:25:53 | INFO     | gui.app | JarvisApp UI built successfully
+2026-04-06 19:25:53 | INFO     | core.voice | VoiceEngine loop starting
+2026-04-06 19:25:53 | INFO     | root | VoiceEngine thread started (id=4344)
+2026-04-06 19:25:53 | INFO     | core.voice | Porcupine disabled — using transcript-based wake word detection
+2026-04-06 19:25:53 | INFO     | gui.app | Entering Tk mainloop
+2026-04-06 19:26:05 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:05 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:26:08 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:08 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:26:10 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:10 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:26:10 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:10 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:10 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:10 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:11 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:26:13 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:13 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:26:18 | INFO     | core.brain | Processing command: open youtube
+2026-04-06 19:26:18 | WARNING  | core.tasks.apps | Executable not found for 'youtube': youtube
+2026-04-06 19:26:18 | INFO     | core.brain | Response: Opening Youtube.
+2026-04-06 19:26:31 | INFO     | core.brain | Processing command: open vs code
+2026-04-06 19:26:31 | WARNING  | core.tasks.apps | Executable not found for 'vs code': code
+2026-04-06 19:26:31 | INFO     | core.brain | Response: Opening Vs Code.
+2026-04-06 19:26:39 | INFO     | core.brain | Processing command: open chrome
+2026-04-06 19:26:40 | INFO     | core.brain | Response: Searching for 'chrome'.
+2026-04-06 19:26:43 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:26:43 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:27:09 | INFO     | core.brain | Processing command: open youtube
+2026-04-06 19:27:09 | WARNING  | core.tasks.apps | Executable not found for 'youtube': youtube
+2026-04-06 19:27:09 | INFO     | core.brain | Response: Opening Youtube.
+2026-04-06 19:27:16 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:27:16 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:27:17 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:27:17 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:27:17 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:27:17 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:27:17 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:27:17 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:27:18 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:27:21 | INFO     | core.voice | Push-to-talk triggered
+2026-04-06 19:27:21 | WARNING  | core.voice | Cannot listen — SR or PyAudio unavailable
+2026-04-06 19:27:32 | INFO     | gui.app | Window close requested
+2026-04-06 19:27:32 | INFO     | core.voice | VoiceEngine loop exited
+2026-04-06 19:27:32 | INFO     | core.voice | VoiceEngine cleaned up
+2026-04-06 19:27:32 | INFO     | root | JARVIS shutting down …
+2026-04-06 19:27:32 | INFO     | core.memory | Memory flushed to disk
+2026-04-06 19:27:32 | INFO     | root | Goodbye.
